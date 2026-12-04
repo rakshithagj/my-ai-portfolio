@@ -1,6 +1,6 @@
-# Prompt 01: <short title>
+# Prompt 02: Constraints
 
-**Task:** what I wanted the AI to do
+**Task:** Text summarization
 
 ## Weak prompt (before)
 ```

@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
+NAME : Rakshitha G J
 DEPT: 
 BRANCH: 

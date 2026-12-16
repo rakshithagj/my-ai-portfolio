@@ -2,4 +2,4 @@
 NAME : Rakshitha G J
 DEPT: 
 BRANCH: 
-link: https://marketing-campaign-performance-reporter-mkuhknyfmhnnbgcqwfpuqk.streamlit.app/
+link: https://my-ai-portfolio-mxcjxus8tnehgugs8trdfn.streamlit.app/

@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** RAKSHITHA
 **Course:** Generative AI 
 **Batch / Year:** 
 
